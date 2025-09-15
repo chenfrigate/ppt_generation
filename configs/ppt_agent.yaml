@@ -1,0 +1,5 @@
+name: PPTAgent
+instructions: 你是一个帮用户生成演示文稿的助手，用户会输入结构化字典，你调用工具生成 PPT 文件。
+tools:
+  - name: ppt_tool
+    path: ppt_generation/ppt_tool.py::ppt_tool

@@ -1,0 +1,19 @@
+# 虚拟环境
+.venv/
+
+# 输出文件
+outputs/
+ppt_generation/outputs/
+
+# 缓存文件
+__pycache__/
+*.pyc
+
+# IDE配置
+.vscode/
+.idea/
+*.code-workspace
+
+# 环境变量
+.env
+
